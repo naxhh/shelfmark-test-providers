@@ -1,0 +1,9 @@
+{
+  "manifest_version": 1,
+  "api_version": 0,
+  "id": "fail_no_handler",
+  "name": "Loads with a warning: no handler",
+  "version": "1.0.0",
+  "provides": ["release_source"],
+  "description": "Registers a source and no download handler. It appears and searches, but a download cannot start."
+}

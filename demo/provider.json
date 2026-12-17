@@ -1,0 +1,9 @@
+{
+  "manifest_version": 1,
+  "api_version": 0,
+  "id": "demo",
+  "name": "Demo book",
+  "version": "1.0.0",
+  "provides": ["release_source"],
+  "description": "Settings of every common kind, and a download that is a small EPUB made from the configured text."
+}

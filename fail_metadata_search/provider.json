@@ -1,0 +1,9 @@
+{
+  "manifest_version": 1,
+  "api_version": 0,
+  "id": "fail_metadata_search",
+  "name": "Fails at runtime: metadata search raises",
+  "version": "1.0.0",
+  "provides": ["metadata_provider"],
+  "description": "Loads fine. Its search raises an unexpected KeyError. Unlike release sources, a metadata provider's errors are not isolated by the loader, so this shows what the app does with one."
+}

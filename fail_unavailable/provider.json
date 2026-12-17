@@ -1,0 +1,9 @@
+{
+  "manifest_version": 1,
+  "api_version": 0,
+  "id": "fail_unavailable",
+  "name": "Fails at runtime: service is down",
+  "version": "1.0.0",
+  "provides": ["release_source"],
+  "description": "Loads fine. Its search raises SourceUnavailableError with a message meant for the user."
+}

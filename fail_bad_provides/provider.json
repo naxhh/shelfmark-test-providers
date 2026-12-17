@@ -1,0 +1,9 @@
+{
+  "manifest_version": 1,
+  "api_version": 0,
+  "id": "fail_bad_provides",
+  "name": "Invalid: provides nothing known",
+  "version": "1.0.0",
+  "provides": ["teleporter"],
+  "description": "It lists something Shelfmark does not know how to load, so the provider is invalid."
+}

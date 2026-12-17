@@ -1,0 +1,9 @@
+{
+  "manifest_version": 1,
+  "api_version": 0,
+  "id": "fail_is_available",
+  "name": "Fails at runtime: is_available raises",
+  "version": "1.0.0",
+  "provides": ["release_source"],
+  "description": "Loads fine. is_available raises, so the source must be left out of the source list without breaking the list."
+}

@@ -1,0 +1,9 @@
+{
+  "manifest_version": 1,
+  "api_version": 0,
+  "id": "fail_collision",
+  "name": "Fails to load: replaces a built-in",
+  "version": "1.0.0",
+  "provides": ["release_source"],
+  "description": "Tries to register the built-in direct_download source. It must be rejected and the built-in kept."
+}

@@ -1,0 +1,9 @@
+{
+  "manifest_version": 1,
+  "api_version": 0,
+  "id": "fail_import",
+  "name": "Fails to load: raises on import",
+  "version": "1.0.0",
+  "provides": ["release_source"],
+  "description": "Registers a source, then crashes. The source must be rolled back."
+}

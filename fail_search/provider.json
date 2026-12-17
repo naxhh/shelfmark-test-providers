@@ -1,0 +1,9 @@
+{
+  "manifest_version": 1,
+  "api_version": 0,
+  "id": "fail_search",
+  "name": "Fails at runtime: search raises",
+  "version": "1.0.0",
+  "provides": ["release_source"],
+  "description": "Loads fine. Its search raises an unexpected KeyError; the search must report a failure for this source, not crash."
+}

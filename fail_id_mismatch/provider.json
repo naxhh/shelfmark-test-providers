@@ -1,0 +1,9 @@
+{
+  "manifest_version": 1,
+  "api_version": 0,
+  "id": "some_other_id",
+  "name": "Invalid: id differs from folder",
+  "version": "1.0.0",
+  "provides": ["release_source"],
+  "description": "The manifest id is not the folder name, so the provider is invalid."
+}

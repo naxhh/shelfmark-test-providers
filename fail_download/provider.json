@@ -1,0 +1,9 @@
+{
+  "manifest_version": 1,
+  "api_version": 0,
+  "id": "fail_download",
+  "name": "Fails at runtime: download raises",
+  "version": "1.0.0",
+  "provides": ["release_source"],
+  "description": "Loads and searches fine, and returns one release. Downloading it raises, so the queue must show a failed download."
+}

@@ -1,0 +1,9 @@
+{
+  "manifest_version": 1,
+  "api_version": 0,
+  "id": "demo_metadata",
+  "name": "Demo metadata",
+  "version": "1.0.0",
+  "provides": ["metadata_provider"],
+  "description": "A metadata provider with a small canned catalogue. Search for \"demo\" to see every book."
+}

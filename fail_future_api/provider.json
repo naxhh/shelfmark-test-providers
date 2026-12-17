@@ -1,0 +1,9 @@
+{
+  "manifest_version": 1,
+  "api_version": 99,
+  "id": "fail_future_api",
+  "name": "Invalid: needs a newer API",
+  "version": "1.0.0",
+  "provides": ["release_source"],
+  "description": "It asks for plugin API 99, which this Shelfmark does not have, so the provider is invalid."
+}
